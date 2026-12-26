@@ -1,0 +1,4 @@
+primes=9591 sums=131026,503927,2585369
+k=2 sum=131026 sum/(X/logX)=15.084926 maxf/p=0.714286 at p=7 f=5
+k=4 sum=503927 sum/(X/logX)=58.016740 maxf/p=1.666667 at p=3 f=5
+k=10 sum=2585369 sum/(X/logX)=297.651606 maxf/p=3.666667 at p=3 f=11
